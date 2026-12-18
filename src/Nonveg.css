@@ -1,0 +1,50 @@
+
+.nonveg-container {
+  padding: 20px;
+}
+
+.nonveg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.nonveg-card {
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nonveg-image {
+  font-size: 50px;
+}
+
+.nonveg-card h3 {
+  color: #333;
+}
+
+.nonveg-card p {
+  color: #e63946;
+  font-weight: bold;
+}
+
+.nonveg-card button {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nonveg-card button:hover {
+  background-color: #b71c1c;
+}
+
+@media (max-width: 768px) {
+  .nonveg-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
